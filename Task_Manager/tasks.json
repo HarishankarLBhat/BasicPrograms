@@ -1,0 +1,16 @@
+[
+    {
+        "id": "task-001",
+        "task": "Complete Python assignment",
+        "category": "Academic",
+        "deadline": "2026-12-10T18:30",
+        "completed": true
+    },
+    {
+        "id": "0cfd82fb-bb12-40a6-aa2a-64da75edbfe5",
+        "task": "An Project using Ai",
+        "category": "Work",
+        "deadline": "2026-12-31T00:10",
+        "completed": false
+    }
+]
